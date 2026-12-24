@@ -1,3 +1,7 @@
 name = "sveltia-cms-auth"
 main = "src/index.js"
 compatibility_date = "2026-11-11"
+
+[vars]
+ALLOWED_DOMAINS = "ethnikos-sidirokastrou-official-website.pages.dev"
+GITHUB_CLIENT_ID = "Ov23li8uU4bTsMftZweG"
